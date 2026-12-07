@@ -1,0 +1,7 @@
+MAX_BYTES = 64000000
+USAGE = "error: expected one argument: PARQUET_FILE or -"
+MAGIC = b"PAR1"
+ENCRYPTED_MAGIC = b"PARE"
+FLOAT = 4
+DOUBLE = 5
+MAX_DEPTH = 32
